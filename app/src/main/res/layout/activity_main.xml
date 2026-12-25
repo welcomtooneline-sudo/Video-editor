@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="24dp">
+    <EditText android:id="@+id/a" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="প্রথম সংখ্যা" android:inputType="numberDecimal|numberSigned" />
+    <EditText android:id="@+id/b" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="দ্বিতীয় সংখ্যা" android:inputType="numberDecimal|numberSigned" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@+id/add" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="+" />
+        <Button android:id="@+id/sub" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="−" />
+        <Button android:id="@+id/mul" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="×" />
+        <Button android:id="@+id/div" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="÷" />
+    </LinearLayout>
+    <TextView android:id="@+id/result" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:padding="16dp" android:textSize="24sp"
+        android:freezesText="true" android:text="ফলাফল" />
+    <Button android:id="@+id/clear" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="ক্লিয়ার" />
+</LinearLayout>
